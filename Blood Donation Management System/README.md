@@ -1,9 +1,9 @@
-# Part B — Doubly Linked List Application: Blood Donation Management System
+# Doubly Linked List Application: Blood Donation Management System
 
 ## Why a doubly linked list fits this project
 A donor-directory browsing session can require moving both forward and backward through donor records. Staff may also add a donor after the currently selected record or remove the selected record. A doubly linked list supports these operations directly through `next` and `prev` pointers.
 
-**Scope:** This Part B is a data-structures demonstration for managing an in-memory donor directory. It is not a complete clinical or operational blood-bank system. It does not verify donor eligibility, record donations, match transfusions, protect personal data, or save data permanently.
+**Scope:** This is a data-structures demonstration for managing an in-memory donor directory. It is not a complete clinical or operational blood-bank system. It does not verify donor eligibility, record donations, match transfusions, protect personal data, or save data permanently.
 
 ## Features
 1. Display the selected donor.
